@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>官方商品館 - Official Merchandise Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>官方商品館</h1>
+            <p>Official Merchandise Store</p>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="filters">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="搜尋商品...">
+                <button id="searchBtn">搜尋</button>
+            </div>
+            <div class="filter-container">
+                <select id="priceFilter">
+                    <option value="">所有價格</option>
+                    <option value="0-100">$0 - $100</option>
+                    <option value="100-300">$100 - $300</option>
+                    <option value="300-500">$300 - $500</option>
+                    <option value="500+">$500+</option>
+                </select>
+            </div>
+        </section>
+
+        <div id="loading" class="loading">載入中...</div>
+        <section id="merchandise-grid" class="merchandise-grid"></section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 官方商品館. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
